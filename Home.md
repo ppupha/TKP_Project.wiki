@@ -1,3 +1,3 @@
 * [О команде.](https://github.com/ppupha/TKP_Project/wiki/О-команде)
-* [Техническое задание.]()
+* [Техническое задание.](https://github.com/ppupha/TKP_Project/wiki/Техническое-задание.)
 * [Риски.]
